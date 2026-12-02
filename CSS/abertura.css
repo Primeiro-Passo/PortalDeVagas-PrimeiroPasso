@@ -294,3 +294,225 @@ main{
     display: flex;
     flex-direction: column;
 }
+
+
+
+/* TABLETS */
+@media (max-width: 1024px) {
+
+    header {
+        flex-wrap: wrap;
+        gap: 25px;
+        padding: 20px;
+    }
+
+    .logo img {
+        width: 230px;
+    }
+
+    header ul {
+        gap: 15px;
+        font-size: 16px;
+    }
+
+    header ul a {
+        padding: 8px 14px;
+    }
+
+    .apresentacao h1 {
+        font-size: 48px;
+    }
+
+    .opcoes {
+        width: 90%;
+        gap: 20px;
+    }
+
+    .card-jovem, .card-empresa {
+        padding: 25px;
+    }
+
+    .barras {
+        right: 15px;
+        opacity: 0.5;
+    }
+
+    .dividir2 {
+        gap: 25px;
+        padding: 0 20px;
+    }
+
+}
+
+
+/* CELULARES */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 25px;
+        padding: 20px 10px;
+    }
+
+    .logo img {
+        width: 220px;
+    }
+
+    header ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        font-size: 14px;
+    }
+
+    header ul a {
+        padding: 8px 12px;
+    }
+
+    .entrar1 {
+        justify-content: center;
+    }
+
+    main {
+        height: auto;
+    }
+
+    .apresentacao {
+        margin: 40px auto 30px;
+        width: 92%;
+    }
+
+    .apresentacao p:first-child {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .apresentacao h1 {
+        font-size: 36px;
+        line-height: 1.2;
+    }
+
+    .apresentacao p:last-child {
+        font-size: 14px;
+    }
+
+    .opcoes {
+        flex-direction: column;
+        width: 90%;
+        gap: 20px;
+        margin-bottom: 40px;
+    }
+
+    .card-jovem, .card-empresa {
+        min-height: 350px;
+        padding: 25px;
+    }
+
+    .card-jovem h2, .card-empresa h2 {
+        font-size: 23px;
+        margin-bottom: 20px;
+    }
+
+    .card-jovem ul, .card-empresa ul {
+        padding-left: 20px;
+        font-size: 14px;
+        margin-bottom: 25px;
+    }
+
+    .card-jovem a, .card-empresa a {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+
+    .barras {
+        right: 10px;
+        height: 100px;
+        opacity: 0.35;
+    }
+
+    .barras span {
+        width: 20px;
+    }
+
+    .dividir {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+        padding: 0 15px;
+    }
+
+    .dividir2 {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+        padding: 0 20px;
+    }
+
+    .dividir2 ul {
+        line-height: 2;
+    }
+
+    .logo2 {
+        width: 180px;
+    }
+
+    footer span {
+        font-size: 14px;
+    }
+
+    .direitos {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+        padding: 0 15px;
+    }
+
+    .redes {
+        justify-content: center;
+    }
+
+}
+
+
+/* CELULARES PEQUENOS */
+@media (max-width: 480px) {
+
+    .logo img {
+        width: 190px;
+    }
+
+    .btn-entrar {
+        font-size: 10px;
+    }
+
+    header ul {
+        gap: 12px;
+        font-size: 12px;
+    }
+
+    header ul a {
+        padding: 8px 10px;
+    }
+
+    .apresentacao h1 {
+        font-size: 30px;
+    }
+
+    .card-jovem, .card-empresa {
+        padding: 22px;
+        min-height: 370px;
+    }
+
+    .card-jovem h2, .card-empresa h2 {
+        font-size: 21px;
+    }
+
+    .barras {
+        opacity: 0.2;
+    }
+
+    .redes a {
+        font-size: 22px;
+    }
+
+}

@@ -356,8 +356,7 @@ button:active{
     }
 
     .boneca {
-        width: 115px;
-        bottom: 10px;
+        display: none;
     }
 }
 
