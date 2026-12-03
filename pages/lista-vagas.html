@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Vagas - Primeiro Passo</title>
+    <link rel="shortcut icon" href="../img/Ícone de Foguete em Gradiente Roxo.png" type="image/x-icon">
+    <link rel="stylesheet" href="../CSS/vagas.css">
+</head>
+<body>
+
+    <header>
+        <div class="logotipo">
+            <a href="../index.html"><img src="../img/Logo-primeiroPasso.png" alt="Primeiro Passo - Portal de Vagas"></a>
+        </div>
+
+        <ul class="menu">
+            <li><a href="./abertura.html">Início</a></li>
+            <li><a href="./vagas.html">Listas de Vagas</a></li>
+            <li><a href="./minhas-vagas.html">Minhas Vagas</a></li>
+            <li><a href="./planos.html">Planos</a></li>
+            <li><a href="./entrar-jovem.html">Meu Perfil</a></li>
+        </ul>
+    </header>
+
+    <section class="topo">
+        <div class="topo-texto">
+            <h1>Vagas para você <span class="destaque">começar!</span></h1>
+            <p>Encontre oportunidades que combinam com você e dê o próximo passo na sua carreira.</p>
+
+            <div class="busca">
+                <input type="text" placeholder="Cargo, empresa ou palavra-chave...">
+                <button>Buscar Vaga</button>
+            </div>
+        </div>
+
+        <div class="topo-imagem">
+            <img src="../img/maleta.png" alt="">
+        </div>
+    </section>
+
+    <div class="abas">
+        <button class="aba ativa">Todas as Vagas</button>
+        <button class="aba">Jovem Aprendiz</button>
+        <button class="aba">Atendimento</button>
+        <button class="aba">Estágio</button>
+        <button class="aba">Tecnologia</button>
+    </div>
+
+    <div class="conteudo">
+
+        <aside class="filtros">
+            <h3>☰ Filtros</h3>
+
+            <div class="filtro-grupo">
+                <h4>Área de Atuação</h4>
+                <label><input type="checkbox"> Administrativo</label>
+                <label><input type="checkbox"> Atendimento</label>
+                <label><input type="checkbox"> Tecnologia</label>
+                <label><input type="checkbox"> Vendas</label>
+                <label><input type="checkbox"> Marketing</label>
+                <label><input type="checkbox"> Outras</label>
+            </div>
+
+            <div class="filtro-grupo">
+                <h4>Modalidade</h4>
+                <label><input type="checkbox"> Presencial</label>
+                <label><input type="checkbox"> Híbrido</label>
+                <label><input type="checkbox"> Remoto</label>
+            </div>
+
+            <div class="filtro-grupo">
+                <h4>Experiência</h4>
+                <label><input type="checkbox"> Com experiência</label>
+                <label><input type="checkbox" checked> Sem experiência</label>
+            </div>
+
+            <div class="filtro-grupo">
+                <h4>Faixa salarial</h4>
+                <select>
+                    <option>Selecione</option>
+                </select>
+            </div>
+
+            <button class="btn-limpar">↻ Limpar filtros</button>
+        </aside>
+
+        <div class="vagas">
+
+            <div class="vaga">
+                <div class="vaga-logo">
+                <img src="../img/logo-cea.png" alt="C&A">
+                </div>
+                <div class="vaga-info">
+                    <h3>Jovem Aprendiz Administrativo</h3>
+                    <p>🏢 C&amp;A &nbsp;&nbsp; 📍 São Paulo - SP &nbsp;&nbsp; 🕒 Meio Período</p>
+                    <div class="vaga-tags">
+                        <span class="vaga-tag">Jovem Aprendiz</span>
+                        <span class="vaga-tag">Sem experiência</span>
+                    </div>
+                </div>
+                <span class="favorito">♡</span>
+                <a href="#" class="btn-vaga">Ver Vaga →</a>
+            </div>
+
+            <div class="vaga">
+                <div class="vaga-logo">
+                    <img src="../img/logo-bradesco.png" alt="Bradesco">
+                </div>
+                <div class="vaga-info">
+                    <h3>Estágio em Atendimento</h3>
+                    <p>🏢 Bradesco &nbsp;&nbsp; 📍 São Paulo - SP &nbsp;&nbsp; 🕒 6 Horas por dia</p>
+                    <div class="vaga-tags">
+                        <span class="vaga-tag">Estágio</span>
+                        <span class="vaga-tag">Híbrido</span>
+                    </div>
+                </div>
+                <span class="favorito">♡</span>
+                <a href="#" class="btn-vaga">Ver Vaga →</a>
+            </div>
+
+            <div class="vaga">
+                <div class="vaga-logo">
+                    <img src="../img/logo-ifood.png" alt="iFood">
+                </div>
+                <div class="vaga-info">
+                    <h3>Jovem Aprendiz de Operação</h3>
+                    <p>🏢 iFood &nbsp;&nbsp; 📍 São Paulo - SP &nbsp;&nbsp; 🕒 4 Horas por dia</p>
+                    <div class="vaga-tags">
+                        <span class="vaga-tag">Jovem Aprendiz</span>
+                        <span class="vaga-tag">Presencial</span>
+                    </div>
+                </div>
+                <span class="favorito">♡</span>
+                <a href="#" class="btn-vaga">Ver Vaga →</a>
+            </div>
+
+            <div class="vaga">
+                <div class="vaga-logo">
+                    <img src="../img/logo-amazon.png" alt="Amazon">
+                </div>
+                <div class="vaga-info">
+                    <h3>Estágio em Tecnologia</h3>
+                    <p>🏢 Amazon &nbsp;&nbsp; 📍 São Paulo - SP &nbsp;&nbsp; 🕒 6 Horas por dia</p>
+                    <div class="vaga-tags">
+                        <span class="vaga-tag">Estágio</span>
+                        <span class="vaga-tag">Remoto</span>
+                    </div>
+                </div>
+                <span class="favorito">♡</span>
+                <a href="#" class="btn-vaga">Ver Vaga →</a>
+            </div>
+
+            <div class="vaga">
+                <div class="vaga-logo">
+                    <img src="../img/logo-sesc.png" alt="Sesc">
+                </div>
+                <div class="vaga-info">
+                    <h3>Auxiliar Administrativo</h3>
+                    <p>🏢 Sesc &nbsp;&nbsp; 📍 São Paulo - SP &nbsp;&nbsp; 🕒 8 Horas por dia</p>
+                    <div class="vaga-tags">
+                        <span class="vaga-tag">Administrativo</span>
+                        <span class="vaga-tag">Presencial</span>
+                    </div>
+                </div>
+                <span class="favorito">♡</span>
+                <a href="#" class="btn-vaga">Ver Vaga →</a>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="paginacao">
+        <button class="pagina ativa">1</button>
+        <button class="pagina">2</button>
+        <button class="pagina">3</button>
+        <button class="pagina">›</button>
+    </div>
+
+    <div class="dica">
+        <p>🎯 <strong>Dica:</strong> Mantenha o seu currículo sempre atualizado para não perder nenhuma oportunidade</p>
+        <button class="btn-curriculo">Criar Currículo →</button>
+    </div>
+
+    <footer>
+        <div class="footer-conteudo">
+
+            <div class="footer-logo">
+                <img src="../img/Logo-primeiroPasso.png" alt="Primeiro Passo">
+                <p>Vagas e um plano de carreira para quem está começando no mercado de trabalho.</p>
+
+                <div class="redes">
+                    <a href="#">◎</a>
+                    <a href="#">in</a>
+                    <a href="#">f</a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h3>Navegue</h3>
+                <a href="../index.html">Home</a>
+                <a href="./minhas-vagas.html">Minhas Vagas</a>
+                <a href="./vagas.html">Listas de Vagas</a>
+                <a href="./planos.html">Planos</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Legal</h3>
+                <a href="./politica-de-privacidade.html">Política de Privacidade</a>
+                <a href="./termos-de-uso.html">Termos de Uso</a>
+                <a href="#">LGPD</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Para você</h3>
+                <a href="./criar-conta.html">Criar conta</a>
+                <a href="./entrar-jovem.html">Entrar</a>
+                <a href="#">Dúvidas Frequentes</a>
+            </div>
+
+        </div>
+
+        <div class="footer-final">
+            <p>© 2026 Primeiro Passo. Todos os direitos reservados.</p>
+            <p>Feito para quem está começando.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -108,6 +108,7 @@ main .le p{
     font-weight: bold;
     border-radius: 30px;
     cursor: pointer;
+    text-decoration: none;
 }
 .btn-ver:hover{
     background-color: #0E1A3A;
