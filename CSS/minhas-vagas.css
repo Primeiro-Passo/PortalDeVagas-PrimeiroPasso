@@ -352,3 +352,290 @@ footer{
 .rodape-colunas a:hover{
   color: #6d28d9;
 }
+
+/* =========================
+   RESPONSIVIDADE - TABLET
+========================= */
+
+@media (max-width: 1024px){
+
+  header{
+    padding: 15px 25px;
+    gap: 20px;
+  }
+
+  .logo img{
+    width: 230px;
+  }
+
+  nav{
+    gap: 8px;
+  }
+
+  nav a{
+    padding: 10px 16px;
+    font-size: 13px;
+  }
+
+  .topo h1{
+    font-size: 70px;
+  }
+
+  .pastaroxa{
+    width: 160px;
+  }
+
+  .vaga-status{
+    width: 290px;
+    gap: 10px;
+    padding-left: 12px;
+  }
+
+  .vaga-status .botao{
+    width: 110px;
+    padding: 8px 10px;
+  }
+
+  .rodape-colunas{
+    gap: 20px;
+  }
+}
+
+
+/* =========================
+   RESPONSIVIDADE - CELULAR
+========================= */
+
+@media (max-width: 768px){
+
+  header{
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .logo img{
+    width: 220px;
+  }
+
+  nav{
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  nav a{
+    font-size: 12px;
+    padding: 10px 16px;
+  }
+
+  main{
+    padding: 0 15px;
+  }
+
+  .topo{
+    padding-top: 40px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .topo h1{
+    font-size: 55px;
+  }
+
+  .topo p{
+    max-width: 100%;
+  }
+
+  .pastaroxa{
+    width: 130px;
+    align-self: center;
+  }
+
+  .filtros{
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 25px 0;
+  }
+
+  .filtros a{
+    padding: 9px 16px;
+    font-size: 12px;
+  }
+
+  .vaga{
+    flex-wrap: wrap;
+    padding: 15px;
+    gap: 12px;
+  }
+
+  .vaga-icone{
+    width: 55px;
+    height: 55px;
+  }
+
+  .vaga-info{
+    min-width: 0;
+  }
+
+  .vaga-info h3{
+    font-size: 15px;
+  }
+
+  .vaga-status{
+    width: 100%;
+    border-left: none;
+    border-top: 1px solid #ccc;
+    padding: 15px 0 0;
+    margin-top: 5px;
+    flex-wrap: wrap;
+  }
+
+  .vaga-status > div{
+    min-width: 120px;
+  }
+
+  .vaga-status .botao{
+    width: auto;
+  }
+
+  .duvidas{
+    padding: 18px;
+    gap: 12px;
+  }
+
+  .duvidas-texto h4{
+    font-size: 16px;
+  }
+
+  footer{
+    padding: 30px 20px 0;
+  }
+
+  .rodape-colunas{
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px 20px;
+  }
+
+  .rodape-baixo{
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+}
+
+
+/* =========================
+   RESPONSIVIDADE - CELULAR PEQUENO
+========================= */
+
+@media (max-width: 480px){
+
+  .logo img{
+    width: 190px;
+  }
+
+  nav{
+    width: 100%;
+  }
+
+  nav a{
+    font-size: 11px;
+    padding: 9px 12px;
+  }
+
+  .topo h1{
+    font-size: 42px;
+  }
+
+  .apresentacao::after{
+    height: 9px;
+    bottom: 4px;
+  }
+
+  .topo p{
+    font-size: 14px;
+  }
+
+  .pastaroxa{
+    width: 110px;
+  }
+
+  .filtros{
+    gap: 7px;
+  }
+
+  .filtros a{
+    font-size: 11px;
+    padding: 8px 12px;
+  }
+
+  .vaga{
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .vaga-info h3{
+    font-size: 14px;
+  }
+
+  .vaga-info p{
+    font-size: 11px;
+  }
+
+  .vaga-status{
+    gap: 10px;
+  }
+
+  .vaga-status p{
+    font-size: 10px;
+  }
+
+  .vaga-status .botao{
+    font-size: 11px;
+    padding: 8px 12px;
+  }
+
+  .tag{
+    font-size: 10px;
+  }
+
+  .duvidas{
+    align-items: flex-start;
+    padding: 15px;
+  }
+
+  .duvidas-icone{
+    font-size: 25px;
+  }
+
+  .duvidas-texto h4{
+    font-size: 14px;
+  }
+
+  .duvidas-texto p{
+    font-size: 12px;
+  }
+
+  .rodape-colunas{
+    grid-template-columns: 1fr 1fr;
+    gap: 25px 15px;
+  }
+
+  .rodape-colunas h5{
+    font-size: 13px;
+  }
+
+  .rodape-colunas p,
+  .rodape-colunas a{
+    font-size: 11px;
+  }
+
+  .logo-rodape{
+    height: 35px;
+  }
+
+  .rodape-baixo{
+    font-size: 10px;
+  }
+}
