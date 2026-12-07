@@ -3,67 +3,85 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Entrar-Jovem</title>
+    <title>PrimeiroPasso - Entrar</title>
     <link rel="stylesheet" href="../CSS/entrar-jovem.css">
     <link rel="shortcut icon" href="../img/Ícone de Foguete em Gradiente Roxo.png" type="image/x-icon">
 </head>
 <body>
-    <main>
-        <section class="tela-login">
-            <div class="le">
-                        <div class="logo1">
-                            <a href="../index.html"><img class="logo" src="../img/Logo-primeiroPasso.png" alt="Logo-PrimeiroPasso"></a>
-                                            
-                        </div>
-                    <div class="conteudo-le">
-                        <h1>Que bom ter você de volta!</h1>
-                        <p>Entre para ver as vagas novas e continuar de onde parou.</p>
-                    </div>
+
+    <article>
+        <header>
+            <div>
+                <a href="../index.html"><img class="logo" src="/img/Logo-primeiroPasso.png" alt="Logo PrimeiroPasso"></a>
+            </div>
+        </header>
+
+            <div class="texto">
+                <h1>Que bom ter você de volta!</h1>
+                <p>Entre para ver as vagas novas e continuar de onde parou.</p>
             </div>
 
-            <div class="ld">
-                <div class="criar-conta">
-                    <p>Ainda não tem uma conta?</p>
-                    <a href="../pages/criar-conta.html">Criar conta</a>
-                </div>
+    </article>
 
-                <div class="placeholder-1">
-                    <div class="entrar-texto">
-                        <h2>Entrar</h2>
-                        <p>Use o e-mail e a senha do seu cadastro</p>
-                    </div>
-                    <div class="form-preencher">
-                        <h4>E-mail</h4>
-                        <input type="text" placeholder="voce@email.com">
-                    </div>
-                    <div class="senha-esqueci">
-                        <h4>Senha</h4>
-                        <a href="#">Esqueci minha senha</a>
-                    </div>
-                        <div class="campo-senha">
-                        <input type="password" placeholder="Sua senha:" id="senha">
-                        <button id="btn-mostrar" type="button" class="mostrar-senha">Mostrar</button>
-                    </div>
-                    <p>ou</p>
-
-                    <div class="primeira-vez">
-                        <h3>Primeira vez aqui?</h3>
-                        <p>Crie uma conta como jovem ou como empresa e comece em poucos minutos.</p>
-                        <div class="botoes-conta">
-                            <a href="#" class="btn-jovem">Sou jovem</a>
-                            <a href="#" class="btn-empresa">Sou empresa</a>
-                        </div>
-                    </div>
-
-                </div>
+    <aside>
+        <header>
+            <div class="botao">
+                <p>Ainda não tem uma conta?</p>
+                <a href="../pages/criar-conta.html">Criar Conta</a>
             </div>
-        </section>
-    </main>
+        </header>
+
+        <div class="alinhar">
+            <section class="formulario">
+            <h2>Entrar</h2>
+            <p class="subtitulo">Use o e-mail e a senha do seu cadastro</p>
+            <form>
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" placeholder="voce@email.com" required>
+                </div>
+                <div class="campo">
+                    <div class="senha-titulo">
+                        <label for="senha">Senha</label>
+                        <a href="">Esqueci minha senha</a>
+                    </div>
+                    <div class="senha-input">
+                        <input type="password" id="senha" placeholder="Sua senha:" required>
+                        <button type="button">Mostrar</button>
+                    </div>
+                </div>
+                <button type="submit" class="entrar">Entrar</button>
+            </form>
+                </section>
+            
+                <p class="ou">ou</p>
+            
+                <section class="primeiro-acesso">
+            <h3>Primeira vez aqui?</h3>
+            <p>Crie uma conta como jovem ou como empresa e comece em poucos minutos.</p>
+            <div class="opcoes">
+                <a href="../pages/criar-conta.html" class="jovem">Sou jovem</a>
+                <a href="../pages/criar-conta.html" class="empresa">Sou empresa</a>
+            </div>
+                </section>
+        </div>
+
+    </aside>
 
 
 
 
 
 
+
+
+
+
+
+
+
+
+
+    
 </body>
 </html>
