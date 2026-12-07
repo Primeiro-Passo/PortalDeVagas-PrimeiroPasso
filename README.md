@@ -11,7 +11,7 @@ A aplicação web **PrimeiroPasso** tem como foco principal ajudar jovens que pr
 É um site **100% responsivo**, focado na Experiência do Usuário (UX), facilitando a interação e a navegação em qualquer dispositivo.
 
 ### 🔗 Link do Site
-[Ver Site no Ar]((https://primeiro-passo.github.io/PortalDeVagas-PrimeiroPasso/))
+[Ver Site no Ar](https://primeiro-passo.github.io/PortalDeVagas-PrimeiroPasso/)
 
 ### ✨ Funcionalidades
 - 📱 **Layout Responsivo** - Celular, Tablet, Desktop e Notebook
